@@ -1,26 +1,26 @@
 {
-  "runId": "20261129_230002",
-  "startedAt": "2026-11-29T23:00:02",
+  "runId": "20261130_080002",
+  "startedAt": "2026-11-30T08:00:02",
   "modules": [
     {
       "name": "경제지표",
       "status": "updated",
-      "completedAt": "2026-11-29T23:00:03"
+      "completedAt": "2026-11-30T08:00:03"
     },
     {
       "name": "Context Macro",
       "status": "updated",
-      "completedAt": "2026-11-29T23:00:05"
+      "completedAt": "2026-11-30T08:00:05"
     },
     {
       "name": "실적 캘린더",
       "status": "updated",
-      "completedAt": "2026-11-29T23:00:06"
+      "completedAt": "2026-11-30T08:00:06"
     },
     {
       "name": "Report",
       "status": "updated",
-      "completedAt": "2026-11-29T23:00:09"
+      "completedAt": "2026-11-30T08:00:09"
     },
     {
       "name": "PCA I",
@@ -33,7 +33,7 @@
     {
       "name": "Consensus",
       "status": "updated",
-      "completedAt": "2026-11-30T00:12:04"
+      "completedAt": "2026-11-30T09:12:16"
     },
     {
       "name": "PCA II·III·국가별 경제지표",
@@ -42,32 +42,32 @@
     {
       "name": "CAI",
       "status": "updated",
-      "completedAt": "2026-11-30T00:45:08"
+      "completedAt": "2026-11-30T09:45:16"
     },
     {
       "name": "Surprise Index",
       "status": "updated",
-      "completedAt": "2026-11-30T00:45:18"
+      "completedAt": "2026-11-30T09:45:29"
     },
     {
       "name": "PMI",
       "status": "updated",
-      "completedAt": "2026-11-30T00:45:24"
+      "completedAt": "2026-11-30T09:45:35"
     },
     {
       "name": "Factor",
       "status": "updated",
-      "completedAt": "2026-11-30T00:47:23"
+      "completedAt": "2026-11-30T09:48:16"
     },
     {
       "name": "Theme",
       "status": "updated",
-      "completedAt": "2026-11-30T00:47:45"
+      "completedAt": "2026-11-30T09:48:27"
     },
     {
       "name": "Market Rotation",
       "status": "updated",
-      "completedAt": "2026-11-30T00:51:01"
+      "completedAt": "2026-11-30T09:51:49"
     }
   ],
   "held": {
