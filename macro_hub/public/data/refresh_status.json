@@ -1,6 +1,6 @@
 {
-  "runId": "20261202_230002",
-  "startedAt": "2026-12-02T23:00:02",
+  "runId": "20261203_080002",
+  "startedAt": "2026-12-03T08:00:02",
   "modules": [
     {
       "name": "경제지표",
@@ -9,32 +9,32 @@
     {
       "name": "Context Macro",
       "status": "updated",
-      "completedAt": "2026-12-02T23:00:06"
+      "completedAt": "2026-12-03T08:00:06"
     },
     {
       "name": "실적 캘린더",
       "status": "updated",
-      "completedAt": "2026-12-02T23:00:07"
+      "completedAt": "2026-12-03T08:00:06"
     },
     {
       "name": "Report",
       "status": "updated",
-      "completedAt": "2026-12-02T23:00:11"
+      "completedAt": "2026-12-03T08:00:09"
     },
     {
       "name": "PCA I",
       "status": "updated",
-      "completedAt": "2026-12-02T23:00:47"
+      "completedAt": "2026-12-03T08:00:44"
     },
     {
       "name": "CPI 분포",
       "status": "updated",
-      "completedAt": "2026-12-02T23:11:22"
+      "completedAt": "2026-12-03T08:10:47"
     },
     {
       "name": "Consensus",
       "status": "updated",
-      "completedAt": "2026-12-02T23:24:14"
+      "completedAt": "2026-12-03T08:16:43"
     },
     {
       "name": "PCA II·III·국가별 경제지표",
@@ -43,32 +43,32 @@
     {
       "name": "CAI",
       "status": "updated",
-      "completedAt": "2026-12-02T23:29:20"
+      "completedAt": "2026-12-03T08:21:18"
     },
     {
       "name": "Surprise Index",
       "status": "updated",
-      "completedAt": "2026-12-02T23:29:30"
+      "completedAt": "2026-12-03T08:21:27"
     },
     {
       "name": "PMI",
       "status": "updated",
-      "completedAt": "2026-12-02T23:29:41"
+      "completedAt": "2026-12-03T08:21:33"
     },
     {
       "name": "Factor",
       "status": "updated",
-      "completedAt": "2026-12-02T23:32:29"
+      "completedAt": "2026-12-03T08:23:16"
     },
     {
       "name": "Theme",
       "status": "updated",
-      "completedAt": "2026-12-02T23:32:41"
+      "completedAt": "2026-12-03T08:23:31"
     },
     {
       "name": "Market Rotation",
       "status": "updated",
-      "completedAt": "2026-12-02T23:36:10"
+      "completedAt": "2026-12-03T08:25:01"
     }
   ],
   "held": {
