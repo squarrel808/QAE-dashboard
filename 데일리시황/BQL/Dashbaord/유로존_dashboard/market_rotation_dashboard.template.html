@@ -1171,7 +1171,10 @@
         root.querySelector('#mrd-map-summary').textContent='종목별 데이터가 없습니다.';
         return;
       }
-      const data=dataset.stocks.filter(d=>valid(d.weight)&&d.weight>0).map(stock=>({...stock,mapValue:customRange?stockMapRangeReturn(stock.prices,customRange):stock.returns?.[mapPeriod]}));
+      // Display Alphabet once, using the user's selected Class A (GOOGL) return.
+      const hasAlphabetA=dataset.stocks.some(d=>mapTicker(d.ticker)==='GOOGL');
+      const displayedStocks=dataset.stocks.filter(d=>!hasAlphabetA||mapTicker(d.ticker)!=='GOOG');
+      const data=displayedStocks.filter(d=>valid(d.weight)&&d.weight>0).map(stock=>({...stock,mapValue:customRange?stockMapRangeReturn(stock.prices,customRange):stock.returns?.[mapPeriod]}));
       const period=dataset.periods?.[mapPeriod];
       const covered=data.filter(d=>valid(d.mapValue));
       const totalWeight=d3.sum(data,d=>d.weight),coveredWeight=d3.sum(covered,d=>d.weight);
@@ -1180,7 +1183,8 @@
       mapRenderedCode=code;
       const messages=[];
       if(covered.length<data.length)messages.push(`회색 ${data.length-covered.length}종목: 선택 기간 주가 부족`);
-      if(dataset.stocks.length>data.length)messages.push(`시가총액 부족 ${dataset.stocks.length-data.length}종목은 면적 계산에서 제외`);
+      if(displayedStocks.length>data.length)messages.push(`시가총액 부족 ${displayedStocks.length-data.length}종목은 면적 계산에서 제외`);
+      if(displayedStocks.length<dataset.stocks.length)messages.push('알파벳은 GOOGL만 표시');
       if(code==='SXXP')messages.push('STOXX 600: 원본의 혼합 통화 시가총액을 사용하므로 면적 비중은 근사치입니다.');
       root.querySelector('#mrd-map-status').textContent=messages.join(' · ');
       if(!data.length)return;
