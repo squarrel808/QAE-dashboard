@@ -1,41 +1,41 @@
 {
-  "runId": "20261208_080002",
-  "startedAt": "2026-12-08T08:00:02",
+  "runId": "20261208_230002",
+  "startedAt": "2026-12-08T23:00:02",
   "modules": [
     {
       "name": "경제지표",
       "status": "updated",
-      "completedAt": "2026-12-08T08:00:03"
+      "completedAt": "2026-12-08T23:00:03"
     },
     {
       "name": "Context Macro",
       "status": "updated",
-      "completedAt": "2026-12-08T08:00:05"
+      "completedAt": "2026-12-08T23:00:05"
     },
     {
       "name": "실적 캘린더",
       "status": "updated",
-      "completedAt": "2026-12-08T08:00:05"
+      "completedAt": "2026-12-08T23:00:06"
     },
     {
       "name": "Report",
       "status": "updated",
-      "completedAt": "2026-12-08T08:00:09"
+      "completedAt": "2026-12-08T23:00:10"
     },
     {
       "name": "PCA I",
       "status": "updated",
-      "completedAt": "2026-12-08T08:00:43"
+      "completedAt": "2026-12-08T23:00:48"
     },
     {
       "name": "CPI 분포",
       "status": "updated",
-      "completedAt": "2026-12-08T08:10:48"
+      "completedAt": "2026-12-08T23:11:19"
     },
     {
       "name": "Consensus",
       "status": "updated",
-      "completedAt": "2026-12-08T08:16:51"
+      "completedAt": "2026-12-08T23:24:24"
     },
     {
       "name": "PCA II·III·국가별 경제지표",
@@ -44,32 +44,32 @@
     {
       "name": "CAI",
       "status": "updated",
-      "completedAt": "2026-12-08T08:21:25"
+      "completedAt": "2026-12-08T23:29:30"
     },
     {
       "name": "Surprise Index",
       "status": "updated",
-      "completedAt": "2026-12-08T08:21:34"
+      "completedAt": "2026-12-08T23:29:39"
     },
     {
       "name": "PMI",
       "status": "updated",
-      "completedAt": "2026-12-08T08:21:40"
+      "completedAt": "2026-12-08T23:29:51"
     },
     {
       "name": "Factor",
       "status": "updated",
-      "completedAt": "2026-12-08T08:23:43"
+      "completedAt": "2026-12-08T23:32:34"
     },
     {
       "name": "Theme",
       "status": "updated",
-      "completedAt": "2026-12-08T08:23:55"
+      "completedAt": "2026-12-08T23:32:47"
     },
     {
       "name": "Market Rotation",
       "status": "updated",
-      "completedAt": "2026-12-08T08:25:28"
+      "completedAt": "2026-12-08T23:36:15"
     }
   ],
   "held": {
