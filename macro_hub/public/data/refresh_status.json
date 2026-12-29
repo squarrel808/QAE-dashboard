@@ -1,26 +1,26 @@
 {
-  "runId": "20261228_230002",
-  "startedAt": "2026-12-28T23:00:02",
+  "runId": "20261229_080002",
+  "startedAt": "2026-12-29T08:00:02",
   "modules": [
     {
       "name": "경제지표",
       "status": "updated",
-      "completedAt": "2026-12-28T23:00:03"
+      "completedAt": "2026-12-29T08:00:04"
     },
     {
       "name": "Context Macro",
       "status": "updated",
-      "completedAt": "2026-12-28T23:00:06"
+      "completedAt": "2026-12-29T08:00:07"
     },
     {
       "name": "실적 캘린더",
       "status": "updated",
-      "completedAt": "2026-12-28T23:00:06"
+      "completedAt": "2026-12-29T08:00:07"
     },
     {
       "name": "Report",
       "status": "updated",
-      "completedAt": "2026-12-28T23:00:14"
+      "completedAt": "2026-12-29T08:00:12"
     },
     {
       "name": "PCA I",
@@ -33,41 +33,42 @@
     {
       "name": "Consensus",
       "status": "updated",
-      "completedAt": "2026-12-29T00:06:47"
+      "completedAt": "2026-12-29T09:12:03"
     },
     {
       "name": "PCA II·III·국가별 경제지표",
-      "status": "failed"
+      "status": "updated",
+      "completedAt": "2026-12-29T09:15:09"
     },
     {
       "name": "CAI",
       "status": "updated",
-      "completedAt": "2026-12-29T00:40:29"
+      "completedAt": "2026-12-29T09:18:05"
     },
     {
       "name": "Surprise Index",
       "status": "updated",
-      "completedAt": "2026-12-29T00:40:38"
+      "completedAt": "2026-12-29T09:18:19"
     },
     {
       "name": "PMI",
       "status": "updated",
-      "completedAt": "2026-12-29T00:40:53"
+      "completedAt": "2026-12-29T09:18:27"
     },
     {
       "name": "Factor",
       "status": "updated",
-      "completedAt": "2026-12-29T00:42:50"
+      "completedAt": "2026-12-29T09:20:46"
     },
     {
       "name": "Theme",
       "status": "updated",
-      "completedAt": "2026-12-29T00:43:01"
+      "completedAt": "2026-12-29T09:20:53"
     },
     {
       "name": "Market Rotation",
       "status": "updated",
-      "completedAt": "2026-12-29T00:44:38"
+      "completedAt": "2026-12-29T09:25:01"
     }
   ],
   "held": {
